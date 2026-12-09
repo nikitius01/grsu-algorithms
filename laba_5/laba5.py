@@ -47,5 +47,5 @@ print("   " + " ".join(str(i) for i in range(1, n + 1)))
 for i, row in enumerate(matrix, start=1):
     print(f"{i}: " + " ".join(map(str, row)))
 
-print("BFS с вершины 3:", " -> ".join(map(str, bfs(2))))
-print("DFS с вершины 5:", " -> ".join(map(str, dfs(4, set(), []))))
+print("в ширину с вершины 3:", " -> ".join(map(str, bfs(2))))
+print("в глубину с вершины 5:", " -> ".join(map(str, dfs(4, set(), []))))
